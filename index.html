@@ -9,26 +9,44 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#202820;--muted:#68736a;--green:#174b35;--green2:#236847;--gold:#b88735;--gold-light:#f8efd9;--line:#e9e5da;--red:#bd3434;--shadow:0 16px 45px rgba(30,55,38,.09)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:"Hind Siliguri",sans-serif;line-height:1.6}a{color:inherit}
-.wrap{width:min(1120px,calc(100% - 32px));margin:auto}.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+:root{--ink:#26352b;--muted:#66756a;--green:#17613d;--green2:#25834f;--gold:#d69a20;--gold-light:#fff3cc;--line:#e6eadf;--red:#d34432;--shadow:0 16px 45px rgba(35,91,55,.11)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fffefa;color:var(--ink);font-family:"Hind Siliguri",sans-serif;line-height:1.6}a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 32px));margin:auto}.top{position:sticky;top:0;z-index:10;background:rgba(255,255,250,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-family:"Playfair Display",Georgia,serif;font-size:25px;font-weight:800;letter-spacing:1.8px;color:var(--green);line-height:1}.brand small{display:block;text-align:center;font:700 9px "Hind Siliguri",sans-serif;letter-spacing:3px;color:var(--gold);margin-top:6px}
-.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:999px;background:var(--green);color:#fff;font:700 15px "Hind Siliguri",sans-serif;padding:11px 21px;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{background:#103a29;transform:translateY(-1px)}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:999px;background:linear-gradient(110deg,#17613d,#25834f);color:#fff;font:700 15px "Hind Siliguri",sans-serif;padding:11px 21px;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{background:#103a29;transform:translateY(-1px)}
 .hero{padding:24px 0 8px}.hero img{width:100%;height:auto;display:block;border-radius:20px;box-shadow:var(--shadow)}
 .intro{text-align:center;padding:35px 0 16px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;color:var(--gold)}.intro h1{font-size:clamp(30px,5vw,49px);line-height:1.2;color:var(--green);margin:8px 0 12px;font-weight:700}.intro p{max-width:680px;margin:0 auto;color:var(--muted);font-size:17px}
-.offer-strip{margin:20px auto 24px;padding:18px 16px;border:1px solid #e7d4a8;border-radius:18px;background:linear-gradient(110deg,#fffaf0,#fff);text-align:center;max-width:760px}.offer-strip strong{display:block;color:#8a5b19;font-size:20px}.offer-strip p{margin:3px 0 10px;color:var(--muted)}
+.offer-strip{margin:20px auto 24px;padding:18px 16px;border:1px solid #f0d27d;border-radius:18px;background:linear-gradient(110deg,#fff6d9 0%,#f0fae9 52%,#fffdf4 100%);text-align:center;max-width:760px}.offer-strip strong{display:block;color:#9a6410;font-size:20px}.offer-strip p{margin:3px 0 10px;color:var(--muted)}
 .timer{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;color:var(--red);font-weight:700}.timer-box{min-width:58px;background:#fff;border:1px solid #f0d6d0;border-radius:10px;padding:5px 10px;font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums}.timer-box small{display:block;font-size:10px;color:var(--muted);font-weight:500}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:22px 0 28px}.product{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:21px 14px;text-align:center;box-shadow:0 7px 24px rgba(30,55,38,.045)}.product.featured{border:2px solid var(--gold);background:linear-gradient(180deg,#fffdf7,#fff)}
-.weight{font-size:18px;font-weight:700;color:var(--green)}.price{font-size:30px;line-height:1.25;font-weight:700;color:var(--green);margin:7px 0 0}.old-price{font-size:15px;color:#9a9a9a;text-decoration:line-through;text-decoration-thickness:2px;margin-top:4px}.product small{display:block;color:var(--muted);font-size:13px;margin-top:5px}.tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--gold);color:#fff;border-radius:99px;padding:3px 12px;font-size:11px;font-weight:700}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:22px 0 28px}.product{position:relative;background:linear-gradient(180deg,#ffffff,#fbfff8);border:1px solid var(--line);border-radius:18px;padding:21px 14px;text-align:center;box-shadow:0 7px 24px rgba(30,55,38,.045)}.product.featured{border:2px solid var(--gold);background:linear-gradient(180deg,#fff8df,#ffffff)}
+.weight{font-size:18px;font-weight:700;color:var(--green)}.price{font-size:30px;line-height:1.25;font-weight:700;color:#16713f;margin:7px 0 0}.old-price{font-size:15px;color:#9a9a9a;text-decoration:line-through;text-decoration-thickness:2px;margin-top:4px}.product small{display:block;color:var(--muted);font-size:13px;margin-top:5px}.tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;background:linear-gradient(90deg,#c88712,#e5ae35);color:#fff;border-radius:99px;padding:3px 12px;font-size:11px;font-weight:700}
 .section-title{text-align:center;color:var(--green);font-size:30px;margin:34px 0 7px}.section-sub{text-align:center;color:var(--muted);margin:0 0 20px}.order{max-width:790px;margin:0 auto 30px;padding:clamp(18px,4vw,30px);border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:var(--shadow)}
 .form-section-title{font-size:18px;font-weight:700;color:var(--green);margin:20px 0 8px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}label.field-label{display:block;font-weight:600;font-size:15px;margin:12px 0 6px}
 input,textarea,select{width:100%;border:1px solid #d9ded7;border-radius:11px;padding:12px 13px;font:500 16px "Hind Siliguri",sans-serif;background:#fff;color:var(--ink)}input:focus,textarea:focus,select:focus{outline:2px solid #d8e7dc;border-color:var(--green2)}textarea{min-height:85px;resize:vertical}
 .delivery-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.delivery-option{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:13px;padding:13px;background:#fff;cursor:pointer}.delivery-option:has(input:checked){border:2px solid var(--green2);background:#f5faf6;padding:12px}.delivery-option input{width:18px;height:18px;accent-color:var(--green);flex:0 0 auto}.delivery-option span{display:block}.delivery-option b{display:block;color:var(--green);font-size:16px}.delivery-option small{color:var(--muted);font-size:13px}
-.summary{background:#fbfaf5;border:1px solid var(--line);border-radius:15px;padding:16px;margin:18px 0}.sumrow{display:flex;justify-content:space-between;gap:12px;padding:5px 0;align-items:center}.sumrow strong{font-variant-numeric:tabular-nums}.sumrow.total{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;font-size:19px;font-weight:700;color:var(--green)}.pay-now{background:var(--gold-light);border-radius:10px;padding:10px 12px;margin-top:10px;color:#694813;font-weight:700}
-.paybox{border:1px solid #d9e7dc;background:#f7fbf7;border-radius:15px;padding:16px;margin:16px 0}.paybox h3{margin:0 0 5px;color:var(--green);font-size:18px}.paynum{font-size:24px;font-weight:700;letter-spacing:1px;color:var(--green)}.note{font-size:13px;color:var(--muted);margin:7px 0}
-.cod-check{display:flex;gap:10px;align-items:flex-start;background:#f7faf7;border:1px solid #dce9de;border-radius:12px;padding:13px;margin:16px 0}.cod-check input{width:19px;height:19px;margin-top:4px;accent-color:var(--green);flex:0 0 auto}.cod-check span{font-weight:600}
+.summary{background:linear-gradient(120deg,#f4faef,#fff9e8);border:1px solid #dce8d7;border-radius:15px;padding:16px;margin:18px 0}.sumrow{display:flex;justify-content:space-between;gap:12px;padding:5px 0;align-items:center}.sumrow strong{font-variant-numeric:tabular-nums}.sumrow.total{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;font-size:19px;font-weight:700;color:var(--green)}.pay-now{background:var(--gold-light);border-radius:10px;padding:10px 12px;margin-top:10px;color:#694813;font-weight:700}
+.paybox{border:1px solid #cfe4d2;background:linear-gradient(120deg,#eff9ef,#fffdf2);border-radius:15px;padding:16px;margin:16px 0}.paybox h3{margin:0 0 5px;color:var(--green);font-size:18px}.paynum{font-size:24px;font-weight:700;letter-spacing:1px;color:var(--green)}.note{font-size:13px;color:var(--muted);margin:7px 0}
+.cod-check{display:flex;gap:10px;align-items:flex-start;background:#f0f8ef;border:1px solid #cfe3cf;border-radius:12px;padding:13px;margin:16px 0}.cod-check input{width:19px;height:19px;margin-top:4px;accent-color:var(--green);flex:0 0 auto}.cod-check span{font-weight:600}
 .btn{width:100%;border-radius:12px;padding:15px;font-size:18px;box-shadow:0 8px 20px rgba(23,75,53,.18)}.btn:disabled{opacity:.6;cursor:wait;transform:none}.status{min-height:24px;text-align:center}
-.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 38px}.contact a{padding:10px 18px;border-radius:999px;background:#f2f6f2;color:var(--green);text-decoration:none;font-weight:700;border:1px solid #dce7dd}footer{text-align:center;padding:24px 16px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);background:#fcfcfa}
+.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 38px}.contact a{padding:10px 18px;border-radius:999px;background:#eff8ed;color:var(--green);text-decoration:none;font-weight:700;border:1px solid #dce7dd}footer{text-align:center;padding:24px 16px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);background:#f7faef}
+
+.media-showcase{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch;margin:26px 0 34px}
+.showcase-photo,.showcase-video{overflow:hidden;border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:var(--shadow)}
+.showcase-photo{position:relative;min-height:330px;background:linear-gradient(145deg,#f6f9ed,#fff7dc);display:flex;align-items:center;justify-content:center;padding:14px}
+.showcase-photo img{width:100%;height:100%;max-height:390px;object-fit:contain;display:block}
+.photo-caption{position:absolute;left:18px;bottom:18px;background:rgba(255,255,255,.94);border:1px solid #e8dfc9;border-radius:13px;padding:9px 14px;display:flex;flex-direction:column;box-shadow:0 5px 18px #00000010}
+.photo-caption span{font:700 10px "Playfair Display",serif;letter-spacing:2px;color:var(--gold)}
+.photo-caption strong{color:var(--green);font-size:16px}.photo-caption small{color:var(--muted);font-size:12px}
+.showcase-video{padding:16px;display:flex;flex-direction:column;justify-content:center;background:linear-gradient(145deg,#f3faef,#fff)}
+.video-heading{text-align:center;margin:2px 0 12px}.video-heading h2{margin:4px 0;color:var(--green);font-size:23px}.video-heading p{margin:0;color:var(--muted)}
+.showcase-video video{width:100%;max-height:360px;aspect-ratio:9/16;object-fit:contain;background:#15251b;border-radius:14px}
+.product.featured{box-shadow:0 12px 30px rgba(190,133,25,.18);transform:translateY(-3px)}
+.combo-ribbon{display:inline-block;background:#fff0bd;color:#80520b;border:1px solid #edcf7c;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:700;margin-bottom:8px}
+.saving{display:inline-block;margin-top:8px;padding:5px 10px;border-radius:999px;background:#e6f5e6;color:#17613d;font-size:13px;font-weight:700}
+.product .select-pack{display:block;width:100%;margin-top:13px;padding:10px 12px;border:0;border-radius:10px;background:linear-gradient(110deg,#17613d,#25834f);color:white;font:700 14px "Hind Siliguri",sans-serif;cursor:pointer}
+.product .select-pack:hover{filter:brightness(.94)}
+@media(max-width:760px){.media-showcase{grid-template-columns:1fr;gap:15px}.showcase-photo{min-height:260px}.showcase-video video{max-height:440px}.product.featured{transform:none}}
+
 @media(max-width:760px){.products{grid-template-columns:repeat(2,1fr)}.hero img{border-radius:13px}.intro{padding-top:27px}.intro p{font-size:15px}}@media(max-width:480px){.wrap{width:min(100% - 22px,1120px)}.nav{height:62px}.brand{font-size:22px}.nav-cta{padding:9px 15px;font-size:14px}.products{gap:10px}.product{padding:18px 9px}.price{font-size:27px}.grid2,.delivery-options{grid-template-columns:1fr}.section-title{font-size:26px}}
 </style>
 </head>
@@ -37,12 +55,46 @@ input,textarea,select{width:100%;border:1px solid #d9ded7;border-radius:11px;pad
 <main class="wrap">
 <section class="hero"><img src="tea-villa-banner.png" alt="TEA VILLA Premium Gold Clone Tea"></section>
 <section class="intro"><div class="eyebrow">A LITTLE MOMENT OF COMFORT</div><h1>নতুন বছর শুরু হোক<br>এক কাপ বিশেষ চায়ে</h1><p>TEA VILLA Premium Gold Clone Tea — নিজের জন্য কিংবা পরিবারের সঙ্গে চায়ের মুহূর্তগুলোকে আরও উপভোগ্য করে তুলুন।</p></section>
+
+<section class="media-showcase" aria-label="TEA VILLA product and brand video">
+  <div class="showcase-photo">
+    <img src="tea-villa-product.png" alt="TEA VILLA Premium Gold Clone Tea product packs">
+    <div class="photo-caption"><span>TEA VILLA</span><strong>Premium Gold Clone Tea</strong><small>এক কাপ চায়ে প্রতিদিনের বিশেষ মুহূর্ত</small></div>
+  </div>
+  <div class="showcase-video">
+    <div class="video-heading"><span class="eyebrow">OUR TEA, OUR MOMENT</span><h2>TEA VILLA-এর বিশেষ মুহূর্ত</h2><p>আমাদের চায়ের ভিডিওটি দেখুন</p></div>
+    <video controls playsinline preload="metadata" poster="tea-villa-product.png">
+      <source src="tea-villa-ad-video.mp4" type="video/mp4">
+      আপনার ব্রাউজার ভিডিও প্লে করতে পারছে না।
+    </video>
+    <p class="note">ভিডিওটি দেখানোর জন্য আপনার বিজ্ঞাপনের MP4 ফাইলটি tea-villa-ad-video.mp4 নামে একই GitHub ফোল্ডারে আপলোড করুন।</p>
+  </div>
+</section>
+
 <section class="offer-strip"><strong>নতুন বছরের বিশেষ অফার!</strong><p>সীমিত সময়ের অফার মূল্য — আপনার অর্ডারটি সময়ের মধ্যে সম্পন্ন করুন।</p><div class="timer"><span>অফার শেষ হতে বাকি</span><span class="timer-box"><span id="minutes">38</span><small>মিনিট</small></span><span class="timer-box"><span id="seconds">00</span><small>সেকেন্ড</small></span></div><p class="note" id="timerNote">এই পেজে আপনার অফার কাউন্টডাউন শুরু হয়েছে।</p></section>
 <section class="products" aria-label="New Year offer price list">
-<article class="product"><div class="weight">২৫০ গ্রাম</div><div class="price">৳৩০০</div><div class="old-price">৳৪৫০</div><small>ট্রায়াল প্যাক</small></article>
-<article class="product"><div class="weight">৫০০ গ্রাম</div><div class="price">৳৫৫০</div><div class="old-price">৳৭০০</div><small>জনপ্রিয় সাইজ</small></article>
-<article class="product featured"><span class="tag">ফ্যামিলি প্যাক</span><div class="weight">১ কেজি</div><div class="price">৳১,০৫০</div><div class="old-price">৳১,২০০</div><small>পরিবারের জন্য</small></article>
-<article class="product"><div class="weight">২ কেজি কম্বো</div><div class="price">৳১,৯০০</div><div class="old-price">৳২,৪০০</div><small>১ কেজি + ১ কেজি</small></article></section>
+<article class="product featured">
+  <span class="tag">সবচেয়ে জনপ্রিয় কম্বো</span><div class="combo-ribbon">সর্বোচ্চ সাশ্রয় — ৳৫০০</div>
+  <div class="weight">২ কেজি কম্বো</div><div class="price">৳১,৯০০</div><div class="old-price">৳২,৪০০</div>
+  <small>১ কেজি + ১ কেজি</small><span class="saving">৳৫০০ সাশ্রয় • পরিবারে বেশি চা</span>
+  <button class="select-pack" type="button" data-product="2kg combo">এই কম্বোটি নিন</button>
+</article>
+<article class="product">
+  <div class="weight">১ কেজি</div><div class="price">৳১,০৫০</div><div class="old-price">৳১,২০০</div>
+  <small>ফ্যামিলি প্যাক</small><span class="saving">৳১৫০ সাশ্রয়</span>
+  <button class="select-pack" type="button" data-product="1kg">১ কেজি নিন</button>
+</article>
+<article class="product">
+  <div class="weight">৫০০ গ্রাম</div><div class="price">৳৫৫০</div><div class="old-price">৳৭০০</div>
+  <small>জনপ্রিয় সাইজ</small><span class="saving">৳১৫০ সাশ্রয়</span>
+  <button class="select-pack" type="button" data-product="500g">৫০০ গ্রাম নিন</button>
+</article>
+<article class="product">
+  <div class="weight">২৫০ গ্রাম</div><div class="price">৳৩০০</div><div class="old-price">৳৪৫০</div>
+  <small>ট্রায়াল প্যাক</small><span class="saving">৳১৫০ সাশ্রয়</span>
+  <button class="select-pack" type="button" data-product="250g">ট্রায়াল প্যাক নিন</button>
+</article>
+</section>
 <h2 class="section-title" id="order">আপনার অর্ডারটি দিন</h2><p class="section-sub">তথ্যগুলো পূরণ করে ডেলিভারি চার্জ পরিশোধের পর অর্ডার পাঠান।</p>
 <form class="order" id="orderForm">
 <input type="hidden" name="source" value="TEA VILLA Landing Page">
@@ -50,7 +102,7 @@ input,textarea,select{width:100%;border:1px solid #d9ded7;border-radius:11px;pad
 <div><label class="field-label" for="name">আপনার নাম *</label><input id="name" name="name" required maxlength="80" autocomplete="name" placeholder="সম্পূর্ণ নাম"></div>
 <div><label class="field-label" for="phone">মোবাইল নম্বর *</label><input id="phone" name="phone" required inputmode="tel" pattern="01[3-9][0-9]{8}" maxlength="11" autocomplete="tel" placeholder="01XXXXXXXXX"></div></div>
 <div class="form-section-title">২. প্যাক ও পরিমাণ</div><div class="grid2">
-<div><label class="field-label" for="product">প্যাক সিলেক্ট করুন *</label><select id="product" name="product" required><option value="250g" data-price="300">২৫০ গ্রাম — ৳৩০০</option><option value="500g" data-price="550" selected>৫০০ গ্রাম — ৳৫৫০</option><option value="1kg" data-price="1050">১ কেজি — ৳১,০৫০</option><option value="2kg combo" data-price="1900">২ কেজি কম্বো — ৳১,৯০০</option></select></div>
+<div><label class="field-label" for="product">প্যাক সিলেক্ট করুন *</label><select id="product" name="product" required><option value="2kg combo" data-price="1900" selected>২ কেজি কম্বো — ৳১,৯০০</option><option value="1kg" data-price="1050">১ কেজি — ৳১,০৫০</option><option value="500g" data-price="550">৫০০ গ্রাম — ৳৫৫০</option><option value="250g" data-price="300">২৫০ গ্রাম — ৳৩০০</option></select></div>
 <div><label class="field-label" for="qty">পরিমাণ *</label><select id="qty" name="quantity"><option value="1">১</option><option value="2">২</option><option value="3">৩</option><option value="4">৪</option><option value="5">৫</option></select></div></div>
 <div class="form-section-title">৩. ডেলিভারি এলাকা নির্বাচন করুন *</div><div class="delivery-options">
 <label class="delivery-option"><input type="radio" name="delivery_zone" value="ঢাকার ভিতরে" data-charge="70" required><span><b>ঢাকার ভিতরে — ৳৭০</b><small>ডেলিভারি চার্জ অগ্রিম</small></span></label>
@@ -84,6 +136,15 @@ function updateTotal(){
  document.getElementById("payNow").textContent=charge===null?"এলাকা নির্বাচন করুন":money(charge);
 }
 product.addEventListener("change",updateTotal);qty.addEventListener("change",updateTotal);deliveryRadios.forEach(r=>r.addEventListener("change",updateTotal));
+document.querySelectorAll(".select-pack").forEach(button=>{
+ button.addEventListener("click",()=>{
+  product.value=button.dataset.product;
+  updateTotal();
+  document.getElementById("order").scrollIntoView({behavior:"smooth",block:"start"});
+  product.focus({preventScroll:true});
+ });
+});
+
 document.getElementById("year").textContent=new Date().getFullYear();updateTotal();
 /* 38-minute timer is a per-tab session countdown, not a verified campaign deadline. */
 const TIMER_KEY="teaVillaOfferDeadline";
