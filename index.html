@@ -108,7 +108,7 @@ document.getElementById('orderForm').addEventListener('submit', async function(e
  try{
    await fetch(APPS_SCRIPT_URL,{method:'POST',mode:'no-cors',body:params});
    sessionStorage.setItem('teaVillaLastOrder',params.get('order_id'));
-   window.location.href = THANK_YOU_PAGE;
+   window.location.assign('https://tisha7.github.io/tea-villa/thank-you.html');
  }catch(err){
    status.textContent='অর্ডার পাঠানো যায়নি। অনুগ্রহ করে WhatsApp-এ যোগাযোগ করুন।';
    status.style.color='#b42318'; btn.disabled=false; btn.textContent='আবার চেষ্টা করুন';
