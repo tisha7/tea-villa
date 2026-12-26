@@ -83,8 +83,7 @@ footer{text-align:center;padding:22px;color:var(--muted);font-size:12px;border-t
 </main>
 <footer>© <span id="year"></span> TEA VILLA · Premium Tea<br>অর্ডার কনফার্ম ও ডেলিভারির বিস্তারিত ফোনে জানানো হবে।</footer>
 <script>
-const APPS_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
-const THANK_YOU_PAGE = "thank-you.html";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzgIZTjMqqDJu9F-KJ-yY0RBk0iLUhGQqO0H_mUehzDKNQ51oT1t9_DsOjct7lVJIiA/exec";
 const product = document.getElementById('product'), qty = document.getElementById('qty');
 function updateTotal(){
  const price = Number(product.selectedOptions[0].dataset.price || 0) * Number(qty.value);
