@@ -3,115 +3,119 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#fff7ef">
-<title>TEA VILLA | Premium Gold Clone Tea</title>
+<meta name="theme-color" content="#ffffff">
+<title>TEA VILLA | New Year Special Offer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--pink:#e83d78;--pink2:#f9d9e3;--gold:#bd9140;--cream:#fff8ef;--ink:#38231d;--muted:#75665e;--line:#eadbc9;--green:#075b3e}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,"Noto Sans Bengali","Hind Siliguri",sans-serif;line-height:1.55}
-a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 18px}.top{background:#fffdf9;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:66px;display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-family:Georgia,serif;font-weight:800;letter-spacing:1.5px;color:#702b31;font-size:22px}.brand small{display:block;font:600 10px system-ui;letter-spacing:3px;color:var(--gold);text-align:center}.pill{border:1px solid var(--gold);border-radius:999px;padding:8px 14px;text-decoration:none;font-size:13px;font-weight:700}
-.hero{padding:22px 0 10px}.hero img{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 12px 35px #59341b1c}
-.intro{text-align:center;padding:34px 0 20px}.eyebrow{color:var(--pink);font-weight:800;letter-spacing:2px;font-size:12px}.intro h1{font-family:Georgia,serif;font-size:clamp(30px,5vw,48px);margin:8px 0;color:#642b2a}.intro p{max-width:650px;margin:0 auto;color:var(--muted)}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:22px 0}.product{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px 12px;text-align:center;box-shadow:0 5px 18px #5c32100a}.product .weight{font-weight:800;color:#7a3b36}.price{font-size:26px;font-weight:900;color:#a36d20;margin:4px 0}.product small{color:var(--muted)}
-.offer{background:linear-gradient(120deg,#fff0f4,#fffaf1);border:1px solid #efc9d5;border-radius:18px;padding:18px;text-align:center;margin:20px 0}.offer strong{color:#a12f55;font-size:20px}.offer p{margin:5px 0 0;color:var(--muted);font-size:13px}
-.section-title{text-align:center;font-family:Georgia,serif;color:#642b2a;font-size:28px;margin:32px 0 16px}
-.order{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 12px 35px #56351a0c;max-width:760px;margin:0 auto 30px}
-label{display:block;font-weight:700;font-size:14px;margin:12px 0 6px}input,textarea,select{width:100%;border:1px solid #d9c9b8;border-radius:10px;padding:12px 13px;font:inherit;background:#fff;color:var(--ink)}input:focus,textarea:focus,select:focus{outline:2px solid #f3b4c8;border-color:var(--pink)}textarea{min-height:82px;resize:vertical}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.summary{background:#fff8ef;border-radius:12px;padding:14px;margin:15px 0;border:1px dashed #d8b875}.sumrow{display:flex;justify-content:space-between;gap:12px;padding:4px 0}.total{font-weight:900;font-size:20px;color:#8b5b1e;border-top:1px solid var(--line);margin-top:8px;padding-top:8px}.note{font-size:12px;color:var(--muted)}
-.btn{display:block;width:100%;border:0;border-radius:12px;background:var(--pink);color:white;font-size:17px;font-weight:900;padding:15px;cursor:pointer;box-shadow:0 7px 16px #e83d7830}.btn:disabled{opacity:.6;cursor:wait}.paybox{background:#f9f2e8;border:1px solid var(--line);border-radius:12px;padding:13px;margin-top:14px;font-size:14px}.paynum{font-size:20px;font-weight:900;letter-spacing:1px;color:#075b3e}.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0 35px}.contact a{padding:11px 17px;border-radius:999px;background:#075b3e;color:#fff;text-decoration:none;font-weight:800}.contact a.secondary{background:#fff;color:#6d3a30;border:1px solid var(--gold)}
-footer{text-align:center;padding:22px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}
-@media(max-width:700px){.products{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}.order{padding:16px}.hero img{border-radius:12px}}
+:root{--ink:#202820;--muted:#68736a;--green:#174b35;--green2:#236847;--gold:#b88735;--gold-light:#f8efd9;--line:#e9e5da;--red:#bd3434;--shadow:0 16px 45px rgba(30,55,38,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#fff;color:var(--ink);font-family:"Hind Siliguri",sans-serif;line-height:1.6}a{color:inherit}
+.wrap{width:min(1120px,calc(100% - 32px));margin:auto}.top{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-family:"Playfair Display",Georgia,serif;font-size:25px;font-weight:800;letter-spacing:1.8px;color:var(--green);line-height:1}.brand small{display:block;text-align:center;font:700 9px "Hind Siliguri",sans-serif;letter-spacing:3px;color:var(--gold);margin-top:6px}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border:0;border-radius:999px;background:var(--green);color:#fff;font:700 15px "Hind Siliguri",sans-serif;padding:11px 21px;cursor:pointer;transition:.2s}.nav-cta:hover,.btn:hover{background:#103a29;transform:translateY(-1px)}
+.hero{padding:24px 0 8px}.hero img{width:100%;height:auto;display:block;border-radius:20px;box-shadow:var(--shadow)}
+.intro{text-align:center;padding:35px 0 16px}.eyebrow{text-transform:uppercase;letter-spacing:2px;font-size:12px;font-weight:700;color:var(--gold)}.intro h1{font-size:clamp(30px,5vw,49px);line-height:1.2;color:var(--green);margin:8px 0 12px;font-weight:700}.intro p{max-width:680px;margin:0 auto;color:var(--muted);font-size:17px}
+.offer-strip{margin:20px auto 24px;padding:18px 16px;border:1px solid #e7d4a8;border-radius:18px;background:linear-gradient(110deg,#fffaf0,#fff);text-align:center;max-width:760px}.offer-strip strong{display:block;color:#8a5b19;font-size:20px}.offer-strip p{margin:3px 0 10px;color:var(--muted)}
+.timer{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;color:var(--red);font-weight:700}.timer-box{min-width:58px;background:#fff;border:1px solid #f0d6d0;border-radius:10px;padding:5px 10px;font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums}.timer-box small{display:block;font-size:10px;color:var(--muted);font-weight:500}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px;margin:22px 0 28px}.product{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:21px 14px;text-align:center;box-shadow:0 7px 24px rgba(30,55,38,.045)}.product.featured{border:2px solid var(--gold);background:linear-gradient(180deg,#fffdf7,#fff)}
+.weight{font-size:18px;font-weight:700;color:var(--green)}.price{font-size:30px;line-height:1.25;font-weight:700;color:var(--green);margin:7px 0 0}.old-price{font-size:15px;color:#9a9a9a;text-decoration:line-through;text-decoration-thickness:2px;margin-top:4px}.product small{display:block;color:var(--muted);font-size:13px;margin-top:5px}.tag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);white-space:nowrap;background:var(--gold);color:#fff;border-radius:99px;padding:3px 12px;font-size:11px;font-weight:700}
+.section-title{text-align:center;color:var(--green);font-size:30px;margin:34px 0 7px}.section-sub{text-align:center;color:var(--muted);margin:0 0 20px}.order{max-width:790px;margin:0 auto 30px;padding:clamp(18px,4vw,30px);border:1px solid var(--line);border-radius:22px;background:#fff;box-shadow:var(--shadow)}
+.form-section-title{font-size:18px;font-weight:700;color:var(--green);margin:20px 0 8px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}label.field-label{display:block;font-weight:600;font-size:15px;margin:12px 0 6px}
+input,textarea,select{width:100%;border:1px solid #d9ded7;border-radius:11px;padding:12px 13px;font:500 16px "Hind Siliguri",sans-serif;background:#fff;color:var(--ink)}input:focus,textarea:focus,select:focus{outline:2px solid #d8e7dc;border-color:var(--green2)}textarea{min-height:85px;resize:vertical}
+.delivery-options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.delivery-option{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:13px;padding:13px;background:#fff;cursor:pointer}.delivery-option:has(input:checked){border:2px solid var(--green2);background:#f5faf6;padding:12px}.delivery-option input{width:18px;height:18px;accent-color:var(--green);flex:0 0 auto}.delivery-option span{display:block}.delivery-option b{display:block;color:var(--green);font-size:16px}.delivery-option small{color:var(--muted);font-size:13px}
+.summary{background:#fbfaf5;border:1px solid var(--line);border-radius:15px;padding:16px;margin:18px 0}.sumrow{display:flex;justify-content:space-between;gap:12px;padding:5px 0;align-items:center}.sumrow strong{font-variant-numeric:tabular-nums}.sumrow.total{border-top:1px solid var(--line);margin-top:8px;padding-top:12px;font-size:19px;font-weight:700;color:var(--green)}.pay-now{background:var(--gold-light);border-radius:10px;padding:10px 12px;margin-top:10px;color:#694813;font-weight:700}
+.paybox{border:1px solid #d9e7dc;background:#f7fbf7;border-radius:15px;padding:16px;margin:16px 0}.paybox h3{margin:0 0 5px;color:var(--green);font-size:18px}.paynum{font-size:24px;font-weight:700;letter-spacing:1px;color:var(--green)}.note{font-size:13px;color:var(--muted);margin:7px 0}
+.cod-check{display:flex;gap:10px;align-items:flex-start;background:#f7faf7;border:1px solid #dce9de;border-radius:12px;padding:13px;margin:16px 0}.cod-check input{width:19px;height:19px;margin-top:4px;accent-color:var(--green);flex:0 0 auto}.cod-check span{font-weight:600}
+.btn{width:100%;border-radius:12px;padding:15px;font-size:18px;box-shadow:0 8px 20px rgba(23,75,53,.18)}.btn:disabled{opacity:.6;cursor:wait;transform:none}.status{min-height:24px;text-align:center}
+.contact{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:22px 0 38px}.contact a{padding:10px 18px;border-radius:999px;background:#f2f6f2;color:var(--green);text-decoration:none;font-weight:700;border:1px solid #dce7dd}footer{text-align:center;padding:24px 16px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);background:#fcfcfa}
+@media(max-width:760px){.products{grid-template-columns:repeat(2,1fr)}.hero img{border-radius:13px}.intro{padding-top:27px}.intro p{font-size:15px}}@media(max-width:480px){.wrap{width:min(100% - 22px,1120px)}.nav{height:62px}.brand{font-size:22px}.nav-cta{padding:9px 15px;font-size:14px}.products{gap:10px}.product{padding:18px 9px}.price{font-size:27px}.grid2,.delivery-options{grid-template-columns:1fr}.section-title{font-size:26px}}
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><div class="brand">TEA VILLA<small>PREMIUM TEA</small></div><a class="pill" href="#order">অর্ডার করুন</a></div></header>
+<header class="top"><div class="wrap nav"><div class="brand">TEA VILLA<small>PREMIUM GOLD CLONE TEA</small></div><a class="nav-cta" href="#order">অর্ডার করুন</a></div></header>
 <main class="wrap">
-<section class="hero"><img src="tea-villa-banner.png" alt="Tea Villa brand banner"></section>
-<section class="intro">
-<div class="eyebrow">A LITTLE MOMENT OF COMFORT</div>
-<h1>প্রতিদিনের চায়ে একটু বিশেষত্ব</h1>
-<p>TEA VILLA Premium Gold Clone Tea — আপনার পছন্দের চায়ের জন্য সহজ অনলাইন অর্ডার। অর্ডার কনফার্ম করার আগে আমাদের টিম আপনার সঙ্গে যোগাযোগ করবে।</p>
-</section>
-<section class="products" aria-label="পণ্যের প্যাক ও দাম">
-<div class="product"><div class="weight">২৫০ গ্রাম</div><div class="price">৳৩০০</div><small>ট্রায়াল প্যাক</small></div>
-<div class="product"><div class="weight">৫০০ গ্রাম</div><div class="price">৳৫৫০</div><small>জনপ্রিয় সাইজ</small></div>
-<div class="product"><div class="weight">১ কেজি</div><div class="price">৳১,০৫০</div><small>ফ্যামিলি প্যাক</small></div>
-<div class="product"><div class="weight">২ কেজি কম্বো</div><div class="price">৳১,৯০০</div><small>১ কেজি + ১ কেজি</small></div>
-</section>
-<section class="offer"><strong>২ কেজি কম্বো অফার — ৳১,৯০০</strong><p>ডেলিভারি চার্জ আলাদা। গন্তব্য ও ওজন অনুযায়ী চার্জ অর্ডার কনফার্মের সময় জানানো হবে।</p></section>
-
-<h2 class="section-title" id="order">আপনার অর্ডারটি দিন</h2>
+<section class="hero"><img src="tea-villa-banner.png" alt="TEA VILLA Premium Gold Clone Tea"></section>
+<section class="intro"><div class="eyebrow">A LITTLE MOMENT OF COMFORT</div><h1>নতুন বছর শুরু হোক<br>এক কাপ বিশেষ চায়ে</h1><p>TEA VILLA Premium Gold Clone Tea — নিজের জন্য কিংবা পরিবারের সঙ্গে চায়ের মুহূর্তগুলোকে আরও উপভোগ্য করে তুলুন।</p></section>
+<section class="offer-strip"><strong>নতুন বছরের বিশেষ অফার!</strong><p>সীমিত সময়ের অফার মূল্য — আপনার অর্ডারটি সময়ের মধ্যে সম্পন্ন করুন।</p><div class="timer"><span>অফার শেষ হতে বাকি</span><span class="timer-box"><span id="minutes">38</span><small>মিনিট</small></span><span class="timer-box"><span id="seconds">00</span><small>সেকেন্ড</small></span></div><p class="note" id="timerNote">এই পেজে আপনার অফার কাউন্টডাউন শুরু হয়েছে।</p></section>
+<section class="products" aria-label="New Year offer price list">
+<article class="product"><div class="weight">২৫০ গ্রাম</div><div class="price">৳৩০০</div><div class="old-price">৳৪৫০</div><small>ট্রায়াল প্যাক</small></article>
+<article class="product"><div class="weight">৫০০ গ্রাম</div><div class="price">৳৫৫০</div><div class="old-price">৳৭০০</div><small>জনপ্রিয় সাইজ</small></article>
+<article class="product featured"><span class="tag">ফ্যামিলি প্যাক</span><div class="weight">১ কেজি</div><div class="price">৳১,০৫০</div><div class="old-price">৳১,২০০</div><small>পরিবারের জন্য</small></article>
+<article class="product"><div class="weight">২ কেজি কম্বো</div><div class="price">৳১,৯০০</div><div class="old-price">৳২,৪০০</div><small>১ কেজি + ১ কেজি</small></article></section>
+<h2 class="section-title" id="order">আপনার অর্ডারটি দিন</h2><p class="section-sub">তথ্যগুলো পূরণ করে ডেলিভারি চার্জ পরিশোধের পর অর্ডার পাঠান।</p>
 <form class="order" id="orderForm">
-  <input type="hidden" name="source" value="TEA VILLA Landing Page">
-  <div class="grid2">
-    <div><label for="name">আপনার নাম *</label><input id="name" name="name" required maxlength="80" placeholder="সম্পূর্ণ নাম"></div>
-    <div><label for="phone">মোবাইল নম্বর *</label><input id="phone" name="phone" required inputmode="tel" pattern="01[3-9][0-9]{8}" maxlength="11" placeholder="01XXXXXXXXX"></div>
-  </div>
-  <div class="grid2">
-    <div><label for="product">প্যাক সিলেক্ট করুন *</label><select id="product" name="product" required>
-      <option value="250g" data-price="300">২৫০ গ্রাম — ৳৩০০</option>
-      <option value="500g" data-price="550" selected>৫০০ গ্রাম — ৳৫৫০</option>
-      <option value="1kg" data-price="1050">১ কেজি — ৳১,০৫০</option>
-      <option value="2kg combo" data-price="1900">২ কেজি কম্বো — ৳১,৯০০</option>
-    </select></div>
-    <div><label for="qty">পরিমাণ *</label><select id="qty" name="quantity"><option value="1">১</option><option value="2">২</option><option value="3">৩</option><option value="4">৪</option><option value="5">৫</option></select></div>
-  </div>
-  <label for="address">সম্পূর্ণ ডেলিভারি ঠিকানা *</label><textarea id="address" name="address" required maxlength="400" placeholder="বাসা/রোড, এলাকা, থানা, জেলা"></textarea>
-  <div class="grid2">
-    <div><label for="district">জেলা *</label><input id="district" name="district" required placeholder="যেমন: সিলেট"></div>
-    <div><label for="area">এলাকা/থানা *</label><input id="area" name="area" required placeholder="এলাকার নাম"></div>
-  </div>
-  <label for="trx">ডেলিভারি চার্জ অগ্রিম পাঠালে Transaction ID (যদি থাকে)</label>
-  <input id="trx" name="transaction_id" maxlength="80" placeholder="bKash/Nagad TrxID">
-  <div class="summary">
-    <div class="sumrow"><span>পণ্যের মূল্য</span><strong id="subtotal">৳৫৫০</strong></div>
-    <div class="sumrow"><span>ডেলিভারি চার্জ</span><span>অর্ডার কনফার্মের পর জানানো হবে</span></div>
-    <div class="sumrow total"><span>পণ্যের মোট</span><strong id="total">৳৫৫০</strong></div>
-    <p class="note">পণ্যের মূল্য Cash on Delivery। ডেলিভারি চার্জ অগ্রিম bKash/Nagad-এ দিতে হবে; চার্জ নিশ্চিত করে তারপর পেমেন্ট করবেন।</p>
-  </div>
-  <div class="paybox">
-    <div><strong>bKash / Nagad</strong></div>
-    <div class="paynum">01860270024</div>
-    <div class="note">এই নম্বরে ডেলিভারি চার্জ পাঠানোর আগে TEA VILLA-এর সঙ্গে যোগাযোগ করে চার্জ নিশ্চিত করুন। পণ্যের মূল্য কুরিয়ারে COD থাকবে।</div>
-  </div>
-  <label class="note" style="display:flex;gap:9px;align-items:flex-start;font-weight:500;margin:16px 0"><input type="checkbox" required style="width:auto;margin-top:4px"> আমি আমার দেওয়া তথ্য যাচাই করেছি এবং অর্ডার কনফার্মের জন্য ফোনে যোগাযোগে সম্মত।</label>
-  <button class="btn" id="submitBtn" type="submit">অর্ডার কনফার্মের অনুরোধ পাঠান</button>
-  <p class="note" id="status" role="status" aria-live="polite">অর্ডার পাঠানোর পর Thank You পেজে নেওয়া হবে।</p>
+<input type="hidden" name="source" value="TEA VILLA Landing Page">
+<div class="form-section-title">১. আপনার তথ্য</div><div class="grid2">
+<div><label class="field-label" for="name">আপনার নাম *</label><input id="name" name="name" required maxlength="80" autocomplete="name" placeholder="সম্পূর্ণ নাম"></div>
+<div><label class="field-label" for="phone">মোবাইল নম্বর *</label><input id="phone" name="phone" required inputmode="tel" pattern="01[3-9][0-9]{8}" maxlength="11" autocomplete="tel" placeholder="01XXXXXXXXX"></div></div>
+<div class="form-section-title">২. প্যাক ও পরিমাণ</div><div class="grid2">
+<div><label class="field-label" for="product">প্যাক সিলেক্ট করুন *</label><select id="product" name="product" required><option value="250g" data-price="300">২৫০ গ্রাম — ৳৩০০</option><option value="500g" data-price="550" selected>৫০০ গ্রাম — ৳৫৫০</option><option value="1kg" data-price="1050">১ কেজি — ৳১,০৫০</option><option value="2kg combo" data-price="1900">২ কেজি কম্বো — ৳১,৯০০</option></select></div>
+<div><label class="field-label" for="qty">পরিমাণ *</label><select id="qty" name="quantity"><option value="1">১</option><option value="2">২</option><option value="3">৩</option><option value="4">৪</option><option value="5">৫</option></select></div></div>
+<div class="form-section-title">৩. ডেলিভারি এলাকা নির্বাচন করুন *</div><div class="delivery-options">
+<label class="delivery-option"><input type="radio" name="delivery_zone" value="ঢাকার ভিতরে" data-charge="70" required><span><b>ঢাকার ভিতরে — ৳৭০</b><small>ডেলিভারি চার্জ অগ্রিম</small></span></label>
+<label class="delivery-option"><input type="radio" name="delivery_zone" value="ঢাকার বাইরে" data-charge="130" required><span><b>ঢাকার বাইরে — ৳১৩০</b><small>ডেলিভারি চার্জ অগ্রিম</small></span></label></div>
+<div class="form-section-title">৪. ডেলিভারি ঠিকানা</div><label class="field-label" for="address">সম্পূর্ণ ঠিকানা *</label><textarea id="address" name="address" required maxlength="400" autocomplete="street-address" placeholder="বাসা/রোড, এলাকা, থানা, জেলা"></textarea>
+<div class="grid2"><div><label class="field-label" for="district">জেলা *</label><input id="district" name="district" required placeholder="যেমন: ঢাকা / সিলেট"></div><div><label class="field-label" for="area">এলাকা/থানা *</label><input id="area" name="area" required placeholder="এলাকার নাম"></div></div>
+<div class="summary"><div class="sumrow"><span>পণ্যের মূল্য</span><strong id="subtotal">৳৫৫০</strong></div><div class="sumrow"><span>ডেলিভারি চার্জ</span><strong id="deliveryCharge">এলাকা নির্বাচন করুন</strong></div><div class="sumrow total"><span>পণ্যের মোট (COD)</span><strong id="productTotal">৳৫৫০</strong></div><div class="pay-now">এখন অগ্রিম দিতে হবে শুধু ডেলিভারি চার্জ: <strong id="payNow">এলাকা নির্বাচন করুন</strong></div><p class="note">পণ্যের মূল্য ডেলিভারির সময় Cash on Delivery (COD) হিসেবে পরিশোধ করবেন।</p></div>
+<div class="paybox"><h3>৫. ডেলিভারি চার্জ পেমেন্ট</h3><p class="note">উপরের নির্বাচিত ডেলিভারি চার্জটি bKash অথবা Nagad-এ Send Money করুন। এরপর Transaction ID লিখে অর্ডার পাঠান।</p><div><strong>bKash / Nagad</strong></div><div class="paynum">01860270024</div>
+<label class="field-label" for="trx">পেমেন্টের Transaction ID (TrxID) *</label><input id="trx" name="transaction_id" required maxlength="80" placeholder="পেমেন্ট সম্পন্ন করে TrxID লিখুন"><p class="note">পেমেন্ট করার আগে নির্বাচিত ডেলিভারি চার্জ ও নম্বর যাচাই করুন।</p></div>
+<label class="cod-check"><input type="checkbox" id="codConfirm" required><span>আমি নিশ্চিত করছি যে পণ্যের মূল্য Cash on Delivery (COD) হিসেবে দেব।</span></label>
+<button class="btn" id="submitBtn" type="submit">পেমেন্ট তথ্যসহ অর্ডার কনফার্ম করুন</button><p class="note status" id="status" role="status" aria-live="polite">সব তথ্য যাচাই করে অর্ডার পাঠান।</p>
 </form>
-<div class="contact">
-<a href="https://wa.me/8801860270024" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ</a>
-<a class="secondary" href="tel:+8801860270024">কল করুন</a>
-</div>
+<div class="contact"><a href="https://wa.me/8801860270024" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ</a><a href="tel:+8801860270024">কল করুন</a></div>
 </main>
-<footer>© <span id="year"></span> TEA VILLA · Premium Tea<br>অর্ডার কনফার্ম ও ডেলিভারির বিস্তারিত ফোনে জানানো হবে।</footer>
+<footer>© <span id="year"></span> TEA VILLA · Premium Gold Clone Tea<br>অর্ডার যাচাই ও ডেলিভারির বিস্তারিত ফোনে নিশ্চিত করা হবে।</footer>
 <script>
 const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbzgIZTjMqqDJu9F-KJ-yY0RBk0iLUhGQqO0H_mUehzDKNQ51oT1t9_DsOjct7lVJIiA/exec";
-const THANK_YOU_PAGE = 'thank-you.html';
-const product = document.getElementById('product'), qty = document.getElementById('qty');
+const THANK_YOU_PAGE = "thank-you.html";
+const form = document.getElementById("orderForm");
+const product = document.getElementById("product");
+const qty = document.getElementById("qty");
+const deliveryRadios = document.querySelectorAll('input[name="delivery_zone"]');
+const money = value => "৳" + Number(value).toLocaleString("bn-BD");
+function selectedDeliveryCharge(){const selected=document.querySelector('input[name="delivery_zone"]:checked');return selected?Number(selected.dataset.charge):null;}
 function updateTotal(){
- const price = Number(product.selectedOptions[0].dataset.price || 0) * Number(qty.value);
- const formatted = '৳' + price.toLocaleString('bn-BD');
- document.getElementById('subtotal').textContent = formatted;
- document.getElementById('total').textContent = formatted;
+ const amount=Number(product.selectedOptions[0].dataset.price||0)*Number(qty.value);
+ const charge=selectedDeliveryCharge();
+ document.getElementById("subtotal").textContent=money(amount);
+ document.getElementById("productTotal").textContent=money(amount);
+ document.getElementById("deliveryCharge").textContent=charge===null?"এলাকা নির্বাচন করুন":money(charge);
+ document.getElementById("payNow").textContent=charge===null?"এলাকা নির্বাচন করুন":money(charge);
 }
-product.addEventListener('change', updateTotal); qty.addEventListener('change', updateTotal); updateTotal();
-document.getElementById('year').textContent = new Date().getFullYear();
-document.getElementById('orderForm').addEventListener('submit', async function(e){
+product.addEventListener("change",updateTotal);qty.addEventListener("change",updateTotal);deliveryRadios.forEach(r=>r.addEventListener("change",updateTotal));
+document.getElementById("year").textContent=new Date().getFullYear();updateTotal();
+/* 38-minute timer is a per-tab session countdown, not a verified campaign deadline. */
+const TIMER_KEY="teaVillaOfferDeadline";
+let deadline=Number(sessionStorage.getItem(TIMER_KEY));
+if(!deadline||deadline<Date.now()){deadline=Date.now()+38*60*1000;sessionStorage.setItem(TIMER_KEY,String(deadline));}
+function tickCountdown(){
+ const remaining=Math.max(0,deadline-Date.now()),mins=Math.floor(remaining/60000),secs=Math.floor((remaining%60000)/1000);
+ document.getElementById("minutes").textContent=String(mins).padStart(2,"0");
+ document.getElementById("seconds").textContent=String(secs).padStart(2,"0");
+ if(remaining<=0)document.getElementById("timerNote").textContent="কাউন্টডাউন শেষ হয়েছে। অফারের প্রাপ্যতা জানতে আমাদের সঙ্গে যোগাযোগ করুন।";
+}
+tickCountdown();setInterval(tickCountdown,1000);
+form.addEventListener("submit",async function(e){
  e.preventDefault();
- const btn=document.getElementById('submitBtn'), status=document.getElementById('status');
- if(APPS_SCRIPT_URL.includes('PASTE_YOUR')){
-   status.textContent='Google Sheets সংযোগ এখনো সেটআপ করা হয়নি। আগে Apps Script URL বসাতে হবে।';
-   status.style.color='#b42318'; return;
- }
- btn.disabled=true; btn.textContent='অর্ডার পাঠানো হচ্ছে...';
- status.textContent='অনুগ্রহ করে অপেক্ষা করুন।';
- const params=new URLSearchParams(new FormData(this));
- params.append('order_id','TV-'+Date.now());
+ const btn=document.getElementById("submitBtn"),status=document.getElementById("status");
+ const zone=document.querySelector('input[name="delivery_zone"]:checked');
+ if(!zone){status.textContent="অনুগ্রহ করে ডেলিভারি এলাকা নির্বাচন করুন।";return;}
+ if(!document.getElementById("trx").value.trim()){status.textContent="ডেলিভারি চার্জ পেমেন্টের Transaction ID লিখুন।";document.getElementById("trx").focus();return;}
+ if(!document.getElementById("codConfirm").checked){status.textContent="Cash on Delivery (COD) শর্তে সম্মতি দিন।";return;}
+ btn.disabled=true;btn.textContent="অর্ডার পাঠানো হচ্ছে...";status.textContent="অনুগ্রহ করে অপেক্ষা করুন।";
+ const params=new URLSearchParams(new FormData(form));
+ const orderId="TV-"+Date.now();params.append("order_id",orderId);
+ const charge=selectedDeliveryCharge();
+ /* Existing Apps Script column names remain unchanged; delivery info goes in Source. */
+ params.set("source","TEA VILLA Landing Page | "+zone.value+" | Delivery: "+charge+" BDT");
  try{
-   await fetch(APPS_SCRIPT_URL,{method:'POST',mode:'no-cors',body:params});
-   sessionStorage.setItem('teaVillaLastOrder',params.get('order_id'));
-   window.location.assign('https://tisha7.github.io/tea-villa/thank-you.html');
- }catch(err){
-   status.textContent='অর্ডার পাঠানো যায়নি। অনুগ্রহ করে WhatsApp-এ যোগাযোগ করুন।';
-   status.style.color='#b42318'; btn.disabled=false; btn.textContent='আবার চেষ্টা করুন';
+  await fetch(APPS_SCRIPT_URL,{method:"POST",mode:"no-cors",body:params});
+  sessionStorage.setItem("teaVillaLastOrder",orderId);
+  window.location.assign(THANK_YOU_PAGE);
+ }catch(error){
+  status.textContent="অর্ডার পাঠানো যায়নি। অনুগ্রহ করে WhatsApp-এ যোগাযোগ করুন.";
+  btn.disabled=false;btn.textContent="আবার চেষ্টা করুন";
  }
 });
 </script>
